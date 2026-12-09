@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file.
 
 ---
+## [1.3.2] - 2026-12-09
+
+### Fixed
+- Use the database password resolved by PrestaShop for advanced protection when the Symfony container is unavailable. This fixes authentication when the password contains an escaped percent sign.
+
+---
 ## [1.3.1] - 2026-11-17
 
 ### Changed

@@ -69,7 +69,7 @@ trait ModuleProtectionTrait
                         'driver' => 'pdo_mysql', 'host' => $database['database_host'],
                         'port' => !empty($database['database_port']) ? (int) $database['database_port'] : 3306,
                         'dbname' => $database['database_name'], 'user' => $database['database_user'],
-                        'password' => $database['database_password'], 'charset' => 'utf8mb4',
+                        'password' => _DB_PASSWD_, 'charset' => 'utf8mb4',
                     ]);
                 }
                 $adapter = new \TecSpamGuard\Modern\ProtectionConnection($connection);
